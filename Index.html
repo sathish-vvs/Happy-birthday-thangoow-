@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Thangoow ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:black;
+  color:white;
+  font-family:Segoe UI, sans-serif;
+  text-align:center;
+  overflow:hidden;
+}
+
+/* LIGHTS */
+.lights{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  padding:25px 0;
+}
+.bulb{
+  width:40px;
+  height:55px;
+  border-radius:50%;
+  opacity:.2;
+  position:relative;
+}
+.bulb::before{
+  content:'';
+  position:absolute;
+  top:-25px; left:50%;
+  width:2px; height:25px;
+  background:#aaa;
+}
+.on{
+  animation:glow 1s infinite alternate;
+}
+@keyframes glow{
+  from{opacity:.5; box-shadow:0 0 10px currentColor}
+  to{opacity:1; box-shadow:0 0 30px currentColor}
+}
+
+/* BANNER */
+.banner{
+  display:none;
+  margin:20px auto;
+  padding:15px 30px;
+  font-size:28px;
+  border:2px dashed gold;
+  width:max-content;
+}
+
+/* CAKE */
+.cakeWrap{display:none; margin:30px 0}
+.cake{font-size:120px}
+.candle{font-size:50px; display:none}
+
+/* WISHES */
+.wishes{
+  display:none;
+  max-width:850px;
+  margin:30px auto;
+  line-height:1.8;
+  font-size:17px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LIGHTS -->
+<div class="lights">
+  <div class="bulb" style="color:#ff5c8a;background:#ff5c8a"></div>
+  <div class="bulb" style="color:#ff9f1c;background:#ff9f1c"></div>
+  <div class="bulb" style="color:#2ec4b6;background:#2ec4b6"></div>
+  <div class="bulb" style="color:#90dbf4;background:#90dbf4"></div>
+  <div class="bulb" style="color:#cdb4db;background:#cdb4db"></div>
+</div>
+
+<!-- BANNER -->
+<div class="banner" id="banner">
+  🎉 HAPPY BIRTHDAY THANGOOW 🎉
+</div>
+
+<!-- CAKE -->
+<div class="cakeWrap" id="cakeWrap">
+  <div class="cake">🎂</div>
+  <div class="candle" id="candle">🔥</div>
+</div>
+
+<!-- WISHES -->
+<div class="wishes" id="wishes">
+<p>
+Happy birthday thangoow 🥳❤️‍🩹🫂💋<br>
+Life long happya irukanum mah, God bless you mah 🤍<br>
+Eathukagaum eppaum feel pannatha mah 🥺<br>
+Mama naa eppavume unkoodatha irupa 🤞<br><br>
+
+Iva eppa pathalum sanda pottu irukanum, kovam pattu pogatha mah 😔<br>
+Pasam iruka edathula tha athigam sanda varum nu solluvaanga…<br>
+Athu unma tha mah, mama un mela avaloo paasam veachuruka mah ❤️<br><br>
+
+Love you mah ❤️  
+Naa unnaya romba miss pantra mah 😢  
+Seekiram ennaya paaka vaa mah 🫂<br><br>
+
+<b>Once again HAPPY BIRTHDAY THANGOOW 🎊🎂🥳🫂</b>
+</p>
+</div>
+
+<!-- SONG -->
+<audio id="song" src="hbd.mp3"></audio>
+
+<script>
+const bulbs = document.querySelectorAll('.bulb');
+const song = document.getElementById('song');
+
+window.onload = () => {
+
+  // Song start
+  song.play(hbd.mp.3);
+
+  // 1 sec – lights on
+  setTimeout(()=>{
+    bulbs.forEach(b=>b.classList.add('on'));
+  },1000);
+
+  // 4 sec – banner
+  setTimeout(()=>{
+    banner.style.display="block";
+  },4000);
+
+  // 7 sec – cake
+  setTimeout(()=>{
+    cakeWrap.style.display="block";
+  },7000);
+
+  // 10 sec – candle
+  setTimeout(()=>{
+    candle.style.display="block";
+  },10000);
+
+  // 13 sec – wishes
+  setTimeout(()=>{
+    wishes.style.display="block";
+  },13000);
+};
+</script>
+
+</body>
+</html>
